@@ -64,7 +64,7 @@ export async function startAdvertising(myToken: string): Promise<void> {
 
   BLEAdvertiser.setCompanyId(COMPANY_ID);
 
-  await BLEAdvertiser.broadcast([APP_SERVICE_UUID], hexToBytes(myToken), {
+  await BLEAdvertiser.broadcast(APP_SERVICE_UUID, hexToBytes(myToken), {
     advertiseMode: BLEAdvertiser.ADVERTISE_MODE_BALANCED,
     txPowerLevel: BLEAdvertiser.ADVERTISE_TX_POWER_MEDIUM,
     connectable: false,

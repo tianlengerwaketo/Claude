@@ -22,7 +22,7 @@ declare module 'react-native-ble-advertiser' {
     ADVERTISE_TX_POWER_HIGH: number;
 
     setCompanyId(companyId: number): void;
-    broadcast(serviceUUIDs: string[], manufacturerData: number[], options: BroadcastOptions): Promise<void>;
+    broadcast(serviceUUID: string, manufacturerData: number[], options: BroadcastOptions): Promise<void>;
     stopBroadcast(): Promise<void>;
   }
 

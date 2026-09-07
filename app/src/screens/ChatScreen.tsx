@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Alert, FlatList, KeyboardAvoidingView, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { conversationIdFor, RecipientNotDetectableError, sendMessage, subscribeMessages } from '../services/chatService';
 import { subscribePresence } from '../services/presenceService';
 import { useAppStore } from '../store/useAppStore';
@@ -53,70 +54,74 @@ export function ChatScreen({ route }: Props) {
   };
 
   return (
-    <KeyboardAvoidingView style={styles.screen} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
-      {!canWrite && (
-        <View style={styles.banner}>
-          <Text style={styles.bannerText}>
-            {emoji} {name} ya no tiene "Quiero ser detectado" activado - no le podés escribir hasta que lo vuelva a
-            activar.
-          </Text>
-        </View>
-      )}
+    <SafeAreaView style={styles.screen} edges={['bottom', 'left', 'right']}>
+      <KeyboardAvoidingView style={styles.flexOne} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+        {!canWrite && (
+          <View style={styles.banner}>
+            <Text style={styles.bannerText}>
+              {emoji} {name} ya no tiene "Quiero ser detectado" activado - no le podés escribir hasta que lo vuelva a
+              activar.
+            </Text>
+          </View>
+        )}
 
-      <FlatList
-        data={messages}
-        keyExtractor={(item) => item.id}
-        contentContainerStyle={styles.messages}
-        renderItem={({ item }) => {
-          const isMine = item.senderToken === deviceToken;
-          if (item.type === 'phone_share') {
+        <FlatList
+          data={messages}
+          keyExtractor={(item) => item.id}
+          contentContainerStyle={styles.messages}
+          renderItem={({ item }) => {
+            const isMine = item.senderToken === deviceToken;
+            if (item.type === 'phone_share') {
+              return (
+                <View style={[styles.bubble, isMine ? styles.bubbleMine : styles.bubbleTheirs]}>
+                  <Text style={styles.phoneShareLabel}>
+                    {isMine ? 'Compartiste tu WhatsApp' : 'Compartió su WhatsApp'}
+                  </Text>
+                  <Text style={[styles.bubbleText, isMine && styles.bubbleTextMine]}>{item.text}</Text>
+                  {!isMine && (
+                    <Pressable style={styles.whatsappButton} onPress={() => openWhatsAppChat(item.text)}>
+                      <Text style={styles.whatsappButtonText}>💬 Abrir WhatsApp</Text>
+                    </Pressable>
+                  )}
+                  <Text style={[styles.timestamp, isMine && styles.timestampMine]}>{formatDetectedAt(item.createdAt)}</Text>
+                </View>
+              );
+            }
             return (
               <View style={[styles.bubble, isMine ? styles.bubbleMine : styles.bubbleTheirs]}>
-                <Text style={styles.phoneShareLabel}>{isMine ? 'Compartiste tu WhatsApp' : 'Compartió su WhatsApp'}</Text>
                 <Text style={[styles.bubbleText, isMine && styles.bubbleTextMine]}>{item.text}</Text>
-                {!isMine && (
-                  <Pressable style={styles.whatsappButton} onPress={() => openWhatsAppChat(item.text)}>
-                    <Text style={styles.whatsappButtonText}>💬 Abrir WhatsApp</Text>
-                  </Pressable>
-                )}
                 <Text style={[styles.timestamp, isMine && styles.timestampMine]}>{formatDetectedAt(item.createdAt)}</Text>
               </View>
             );
+          }}
+          ListEmptyComponent={
+            <Text style={styles.emptyText}>Todavía no hay mensajes. Escribí algo para empezar la conversación.</Text>
           }
-          return (
-            <View style={[styles.bubble, isMine ? styles.bubbleMine : styles.bubbleTheirs]}>
-              <Text style={[styles.bubbleText, isMine && styles.bubbleTextMine]}>{item.text}</Text>
-              <Text style={[styles.timestamp, isMine && styles.timestampMine]}>{formatDetectedAt(item.createdAt)}</Text>
-            </View>
-          );
-        }}
-        ListEmptyComponent={
-          <Text style={styles.emptyText}>Todavía no hay mensajes. Escribí algo para empezar la conversación.</Text>
-        }
-      />
-
-      <Pressable style={styles.sharePhoneButton} onPress={handleSharePhone}>
-        <Text style={styles.sharePhoneText}>📞 Compartir mi WhatsApp</Text>
-      </Pressable>
-
-      <View style={styles.inputRow}>
-        <TextInput
-          style={styles.input}
-          value={draft}
-          onChangeText={setDraft}
-          placeholder="Escribí un mensaje..."
-          placeholderTextColor="#9ca3af"
-          multiline
         />
-        <Pressable
-          style={[styles.sendButton, (!draft.trim() || sending) && styles.sendButtonDisabled]}
-          onPress={() => handleSend(draft)}
-          disabled={!draft.trim() || sending}
-        >
-          <Text style={styles.sendButtonText}>Enviar</Text>
+
+        <Pressable style={styles.sharePhoneButton} onPress={handleSharePhone}>
+          <Text style={styles.sharePhoneText}>📞 Compartir mi WhatsApp</Text>
         </Pressable>
-      </View>
-    </KeyboardAvoidingView>
+
+        <View style={styles.inputRow}>
+          <TextInput
+            style={styles.input}
+            value={draft}
+            onChangeText={setDraft}
+            placeholder="Escribí un mensaje..."
+            placeholderTextColor="#9ca3af"
+            multiline
+          />
+          <Pressable
+            style={[styles.sendButton, (!draft.trim() || sending) && styles.sendButtonDisabled]}
+            onPress={() => handleSend(draft)}
+            disabled={!draft.trim() || sending}
+          >
+            <Text style={styles.sendButtonText}>Enviar</Text>
+          </Pressable>
+        </View>
+      </KeyboardAvoidingView>
+    </SafeAreaView>
   );
 }
 
@@ -124,6 +129,9 @@ const styles = StyleSheet.create({
   screen: {
     flex: 1,
     backgroundColor: '#f3f4f6',
+  },
+  flexOne: {
+    flex: 1,
   },
   banner: {
     backgroundColor: '#fef3c7',

@@ -62,10 +62,14 @@ export function useProximityDetection() {
   // missing from the manifest) never blocks the other.
   const permissionsGrantedByRole = useRef<Record<BleRole, boolean>>({ advertise: false, scan: false });
   const scanErrorShown = useRef(false);
-  // Tokens we've already resolved a name/emoji for (or are resolving), so a
-  // burst of repeated adverts from someone already on the list doesn't
-  // trigger a Firestore read per blip.
-  const knownTokens = useRef<Set<string>>(new Set());
+  // Tokens with a Firestore presence lookup currently in flight, so a burst
+  // of repeated adverts for a brand-new token doesn't fire one read per
+  // blip. Always cleared once that lookup settles - it must never become a
+  // permanent "already know this one" cache, or clearing/removing someone
+  // from detectedPeople (e.g. "Vaciar lista") would leave them stuck
+  // showing "Alguien" forever since a re-fetch would never be attempted
+  // again for the rest of the app session.
+  const resolvingTokens = useRef<Set<string>>(new Set());
 
   const ensurePermissions = useCallback(async (role: BleRole) => {
     if (permissionsGrantedByRole.current[role]) return true;
@@ -155,11 +159,11 @@ export function useProximityDetection() {
         const detectedAt = Date.now();
 
         const existing = useAppStore.getState().detectedPeople[token];
-        if (existing || knownTokens.current.has(token)) {
+        if (existing) {
           upsertDetectedPerson({
             token,
-            name: existing?.name ?? 'Alguien',
-            emoji: existing?.emoji ?? '🙂',
+            name: existing.name,
+            emoji: existing.emoji,
             rssi,
             distanceMeters,
             proximity,
@@ -168,21 +172,29 @@ export function useProximityDetection() {
           return;
         }
 
-        knownTokens.current.add(token);
-        const presence = await getPresence(token).catch((error) => {
-          console.warn('[useProximityDetection] getPresence failed', error);
-          return null;
-        });
-        if (cancelled) return;
-        upsertDetectedPerson({
-          token,
-          name: presence?.name ?? 'Alguien',
-          emoji: presence?.emoji ?? '🙂',
-          rssi,
-          distanceMeters,
-          proximity,
-          detectedAt,
-        });
+        // Not in the list (new, or removed since we last saw them) - look
+        // their name/emoji up again, skipping only if that exact lookup is
+        // already in flight from a near-simultaneous advert.
+        if (resolvingTokens.current.has(token)) return;
+        resolvingTokens.current.add(token);
+        try {
+          const presence = await getPresence(token).catch((error) => {
+            console.warn('[useProximityDetection] getPresence failed', error);
+            return null;
+          });
+          if (cancelled) return;
+          upsertDetectedPerson({
+            token,
+            name: presence?.name ?? 'Alguien',
+            emoji: presence?.emoji ?? '🙂',
+            rssi,
+            distanceMeters,
+            proximity,
+            detectedAt,
+          });
+        } finally {
+          resolvingTokens.current.delete(token);
+        }
       }, (error) => {
         if (scanErrorShown.current) return;
         scanErrorShown.current = true;

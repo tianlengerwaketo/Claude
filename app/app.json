@@ -36,7 +36,8 @@
           "modes": ["peripheral", "central"],
           "bluetoothAlwaysPermission": "Esta app usa Bluetooth para detectar a otras personas cercanas que también quieren ser detectadas. Nunca usa tu ubicación GPS."
         }
-      ]
+      ],
+      "react-native-edge-to-edge"
     ]
   }
 }

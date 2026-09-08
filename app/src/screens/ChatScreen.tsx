@@ -16,6 +16,7 @@ export function ChatScreen({ route }: Props) {
   const { token: recipientToken, name, emoji } = route.params;
   const deviceToken = useAppStore((state) => state.deviceToken);
   const profile = useAppStore((state) => state.profile);
+  const markConversationRead = useAppStore((state) => state.markConversationRead);
 
   const conversationId = useMemo(() => conversationIdFor(deviceToken, recipientToken), [deviceToken, recipientToken]);
   const [messages, setMessages] = useState<ChatMessage[]>([]);
@@ -25,6 +26,13 @@ export function ChatScreen({ route }: Props) {
 
   useEffect(() => subscribeMessages(conversationId, setMessages), [conversationId]);
   useEffect(() => subscribePresence(recipientToken, setRecipientPresence), [recipientToken]);
+
+  // Marked read whenever a new message arrives while this screen is open,
+  // not just once on mount - otherwise a reply that lands while you're
+  // still reading the chat would immediately count as "unread" again.
+  useEffect(() => {
+    markConversationRead(conversationId);
+  }, [conversationId, messages, markConversationRead]);
 
   const canWrite = recipientPresence?.isDetectable ?? true; // optimistic until the first snapshot arrives
 

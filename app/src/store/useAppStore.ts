@@ -17,6 +17,8 @@ interface AppState {
   hasHydrated: boolean;
   /** Everyone ever detected - a persistent log, not a live-only radar. */
   detectedPeople: Record<string, DetectedPerson>;
+  /** conversationId -> timestamp (ms) this device last had that chat open, for the unread badge in "Mensajes". */
+  conversationsLastReadAt: Record<string, number>;
 
   setProfile: (profile: UserProfile) => void;
   setDetectable: (value: boolean) => void;
@@ -26,6 +28,7 @@ interface AppState {
   setRemoteOfflineSince: (token: string, value: number | null) => void;
   removeDetectedPerson: (token: string) => void;
   clearDetectedPeople: () => void;
+  markConversationRead: (conversationId: string) => void;
 }
 
 export const useAppStore = create<AppState>()(
@@ -38,6 +41,7 @@ export const useAppStore = create<AppState>()(
       isBluetoothOn: false,
       hasHydrated: false,
       detectedPeople: {},
+      conversationsLastReadAt: {},
 
       setProfile: (profile) => set({ profile }),
       setDetectable: (value) => set({ isDetectable: value }),
@@ -76,6 +80,11 @@ export const useAppStore = create<AppState>()(
         }),
 
       clearDetectedPeople: () => set({ detectedPeople: {} }),
+
+      markConversationRead: (conversationId) =>
+        set((state) => ({
+          conversationsLastReadAt: { ...state.conversationsLastReadAt, [conversationId]: Date.now() },
+        })),
     }),
     {
       name: 'person-detection-profile',
@@ -87,6 +96,7 @@ export const useAppStore = create<AppState>()(
         deviceToken: state.deviceToken,
         profile: state.profile,
         detectedPeople: state.detectedPeople,
+        conversationsLastReadAt: state.conversationsLastReadAt,
       }),
       onRehydrateStorage: () => () => useAppStore.setState({ hasHydrated: true }),
     }

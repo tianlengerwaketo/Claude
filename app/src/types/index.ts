@@ -37,6 +37,12 @@ export interface Presence {
   updatedAt: number;
 }
 
+/** A conversation this device is part of - see subscribeConversationsForToken. */
+export interface Conversation {
+  id: string;
+  otherToken: string;
+}
+
 export type ChatMessageType = 'text' | 'phone_share';
 
 /** Firestore doc at conversations/{conversationId}/messages/{messageId}. */

@@ -9,7 +9,7 @@ on:
       artifact_name:
         description: "Artifact name to fetch"
         required: false
-        default: gente-cerca-debug-apk
+        default: gente-cerca-release-apk
 
 permissions:
   contents: write

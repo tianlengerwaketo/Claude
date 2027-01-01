@@ -4,12 +4,12 @@ on:
   workflow_dispatch:
     inputs:
       run_id:
-        description: "Workflow run ID that produced the app-debug.apk artifact"
-        required: true
+        description: "Dejar vacío para publicar la última app de radares"
+        required: false
       artifact_name:
         description: "Artifact name to fetch"
         required: false
-        default: gente-cerca-release-apk
+        default: aviso-radares-apk
 
 permissions:
   contents: write
@@ -19,21 +19,49 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
+      - name: Buscar la compilación
+        id: build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.run_id }}
+        run: |
+          id="$RUN_ID"
+          if [ -z "$id" ]; then
+            id=$(gh run list --repo "${{ github.repository }}" --workflow radar-build.yml \
+              --status success --limit 1 --json databaseId --jq '.[0].databaseId')
+          fi
+          test -n "$id"
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+
       - uses: actions/download-artifact@v4
         with:
           name: ${{ inputs.artifact_name }}
-          run-id: ${{ inputs.run_id }}
+          run-id: ${{ steps.build.outputs.id }}
           github-token: ${{ github.token }}
           path: dist
 
       - name: Create release with APK asset
         env:
           GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ steps.build.outputs.id }}
+          ARTIFACT: ${{ inputs.artifact_name }}
         run: |
-          tag="apk-run-${{ inputs.run_id }}"
-          gh release create "$tag" \
-            dist/*.apk \
-            --repo "${{ github.repository }}" \
-            --title "Gente Cerca APK" \
-            --notes "APK built from workflow run ${{ inputs.run_id }}." \
-            --target "${{ github.sha }}"
+          # La app de radares usa siempre la misma publicación, así el link no cambia.
+          if [ "$ARTIFACT" = "aviso-radares-apk" ]; then
+            tag=radar-latest
+            title="Aviso de Radares"
+          else
+            tag="apk-run-$RUN_ID"
+            title="Gente Cerca APK"
+          fi
+          notes="APK built from workflow run $RUN_ID."
+          if gh release view "$tag" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release upload "$tag" dist/*.apk --clobber --repo "${{ github.repository }}"
+            gh release edit "$tag" --notes "$notes" --repo "${{ github.repository }}"
+          else
+            extra=""
+            if [ "$tag" = radar-latest ]; then extra="--prerelease --latest=false"; fi
+            gh release create "$tag" dist/*.apk \
+              --repo "${{ github.repository }}" \
+              --title "$title" --notes "$notes" --target "${{ github.sha }}" $extra
+          fi

@@ -45,7 +45,7 @@ class LocationService : Service(), LocationListener {
     override fun onCreate() {
         super.onCreate()
         engine = AlertEngine(
-            listOf("radares_ar.csv", "radares_caba.csv").flatMap { name ->
+            listOf("radares_ar.csv", "radares_caba.csv", "radares_uy.csv").flatMap { name ->
                 RadarData.parse(assets.open(name).bufferedReader().use { it.readText() })
             },
         )

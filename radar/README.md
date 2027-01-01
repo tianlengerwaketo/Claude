@@ -1,6 +1,6 @@
 # Aviso de Radares (prototipo)
 
-App Android + Android Auto que avisa distancia y tiempo hasta el próximo radar fijo en Argentina.
+App Android + Android Auto que avisa distancia y tiempo hasta el próximo radar fijo en Argentina y Uruguay.
 
 - `core/`: cálculo (Kotlin puro). Pruebas: `gradle :core:test`
 - `app/`: teléfono (GPS, voz) y pantalla de Android Auto (categoría POI).
@@ -15,6 +15,11 @@ No se revisaron todos los demás puntos.
 `app/src/main/assets/radares_caba.csv`: cinemómetros de la Ciudad de Buenos Aires, de
 [BA Data](https://data.buenosaires.gob.ar/dataset/camaras-fijas-control-vehicular) (CC BY 2.5 AR), 2027-01-01.
 En ciudad se avisa a menos de 600 m y solo si la cámara está a menos de 50 m de la trayectoria.
+
+`app/src/main/assets/radares_uy.csv`: radares de rutas nacionales de Uruguay, lista de
+[ubicaciones del MTOP](https://www.gub.uy/ministerio-transporte-obras-publicas/comunicacion/publicaciones/ubicacion-radares-0),
+2027-01-01. Las coordenadas se calcularon interpolando entre los mojones de la capa
+`rutas_SD` de geoservicios.mtop.gub.uy. Los equipos pueden operar de forma alternada.
 
 ## Limitaciones
 - No incluye radares móviles, provinciales ni urbanos fuera de CABA. No trae velocidad máxima.

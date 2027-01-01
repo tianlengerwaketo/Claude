@@ -1,0 +1,123 @@
+serie;provincia;municipio;sentido;ruta;km;latitud;longitud
+UY1;Uruguay;Santin Carlos Rossi;;Accesos a Montevideo;5.845;-34.863249;-56.252029
+UY2;Uruguay;Pantanoso;;Accesos a Montevideo;5.1;-34.867201;-56.246231
+UY3;Uruguay;Capurro;;Accesos a Montevideo;2.21;-34.871306;-56.219579
+UY4;Uruguay;Refineria;;Accesos a Montevideo;3.65;-34.871873;-56.233733
+UY5;Uruguay;Pantanoso;;Accesos a Montevideo;5.6;-34.864548;-56.250122
+UY6;Uruguay;Juan Carlos Gomez;;Accesos a Montevideo;1.53;-34.872568;-56.212512
+UY7;Uruguay;Basilio Muñoz;;Ruta 1;19.865;-34.801440;-56.345639
+UY8;Uruguay;Basilio Muñoz;;Ruta 1;20.07;-34.799918;-56.346677
+UY9;Uruguay;Punta de Valdez;;Ruta 1;61.336;-34.587766;-56.703125
+UY10;Uruguay;Punta de Valdez;;Ruta 1;61.178;-34.588664;-56.701850
+UY11;Uruguay;Colonia Valdense;;Ruta 1;120.987;-34.331110;-57.257059
+UY12;Uruguay;Penino a +;;Ruta 1;29;-34.756543;-56.421117
+UY13;Uruguay;Penino a -;;Ruta 1;29.36;-34.754576;-56.424214
+UY14;Uruguay;Ecilda Paullier;;Ruta 1;101.738;-34.370108;-57.052779
+UY15;Uruguay;Florencio Sanchez;;Ruta 2;181.957;-33.880829;-57.376388
+UY16;Uruguay;;;Ruta 3;383.49;-32.207407;-58.003816
+UY17;Uruguay;Bella Unión;;Ruta 3;624.037;-30.262949;-57.589961
+UY18;Uruguay;Bella Unión - Barrio las Láminas;;Ruta 3;626.411;-30.244118;-57.583886
+UY19;Uruguay;Trinidad Acceso;;Ruta 3;191.37;-33.512253;-56.913622
+UY20;Uruguay;Trinidad Acceso;;Ruta 3;187.09;-33.535887;-56.888987
+UY21;Uruguay;Villa María Acceso;;Ruta 3;71.785;-34.511779;-56.762261
+UY22;Uruguay;Villa María Acceso;;Ruta 3;71.15;-34.517482;-56.761473
+UY23;Uruguay;San José-Pque Rodó;;Ruta 3;92.275;-34.334289;-56.729667
+UY24;Uruguay;Termas Guaviyu;;Ruta 3;432.005;-31.840636;-57.885904
+UY25;Uruguay;Termas Dayman;;Ruta 3;476.98;-31.456981;-57.904743
+UY26;Uruguay;Termas Dayman;;Ruta 3;478.265;-31.450501;-57.913500
+UY27;Uruguay;Salto Sur;;Ruta 3;482.92;-31.416007;-57.941252
+UY28;Uruguay;Guichón;;Ruta 4;380.11;-32.364031;-57.209292
+UY29;Uruguay;La Redención;;Ruta 5;13.322;-34.801502;-56.264537
+UY30;Uruguay;La Redención;;Ruta 5;13.625;-34.798500;-56.266225
+UY31;Uruguay;Fauquet;;Ruta 5;17.541;-34.768166;-56.266967
+UY32;Uruguay;Fauquet;;Ruta 5;17.788;-34.766239;-56.265733
+UY33;Uruguay;;;Ruta 5;393.02;-31.696527;-55.941274
+UY34;Uruguay;Juanicó;;Ruta 5;37.48;-34.596582;-56.262199
+UY35;Uruguay;Juanicó;;Ruta 5;38.131;-34.590758;-56.263132
+UY36;Uruguay;Santa Bernardina;;Ruta 5;186.392;-33.367377;-56.509637
+UY37;Uruguay;Pueblo Centenario;;Ruta 5;248;-32.825210;-56.498409
+UY38;Uruguay;Paso Bonilla;;Ruta 5;377.354;-31.812754;-55.975374
+UY39;Uruguay;Tacuarembó / Ruta 26;;Ruta 5;385.972;-31.741289;-55.982334
+UY40;Uruguay;Tacuarembó / Ruta 26;;Ruta 5;393.605;-31.693169;-55.936678
+UY41;Uruguay;Melo / Ruta 7 NE;;Ruta 7;1.136;-32.360260;-54.152870
+UY42;Uruguay;San Jacinto;;Ruta 7;52.528;-34.549905;-55.876881
+UY43;Uruguay;Tala;;Ruta 7;77.785;-34.349928;-55.767874
+UY44;Uruguay;Tala;;Ruta 7;79.5;-34.340262;-55.753605
+UY45;Uruguay;Fray Marcos;;Ruta 7;94.61;-34.205890;-55.744104
+UY46;Uruguay;Fray Marcos;;Ruta 7;97.62;-34.191222;-55.730155
+UY47;Uruguay;Fray Marcos;;Ruta 7;98.078;-34.188441;-55.726521
+UY48;Uruguay;Casupá;;Ruta 7;110.24;-34.104021;-55.658098
+UY49;Uruguay;Casupá;;Ruta 7;111.1;-34.098023;-55.652362
+UY50;Uruguay;Alejandro Gallinal;;Ruta 7;142.01;-33.866257;-55.550895
+UY51;Uruguay;Alejandro Gallinal;;Ruta 7;143.91;-33.859835;-55.534425
+UY52;Uruguay;José Batlle y Ordoñez;;Ruta 7;204.32;-33.473153;-55.151764
+UY53;Uruguay;José Batlle y Ordoñez;;Ruta 7;205.485;-33.464941;-55.146097
+UY54;Uruguay;Cerro Chato Sur;;Ruta 7;249.96;-33.112589;-55.132649
+UY55;Uruguay;Santa Clara del Olimar;;Ruta 7;279.88;-32.924067;-54.955066
+UY56;Uruguay;Santa Clara del Olimar;;Ruta 7;282.53;-32.918001;-54.931665
+UY57;Uruguay;Tupambae;;Ruta 7;303.455;-32.840646;-54.767620
+UY58;Uruguay;Tupambae;;Ruta 7;304.835;-32.836861;-54.755710
+UY59;Uruguay;Cerro de las Cuentas;;Ruta 7;337.215;-32.642737;-54.589374
+UY60;Uruguay;Fraile Muerto;;Ruta 7;350.615;-32.531982;-54.559214
+UY61;Uruguay;Fraile Muerto;;Ruta 7;354.415;-32.514749;-54.530028
+UY62;Uruguay;Punta de Rieles-Barros Blancos;;Ruta 8;13.457;-34.822204;-56.100664
+UY63;Uruguay;Punta de Rieles-Barros Blancos;;Ruta 8;23.479;-34.767007;-56.021462
+UY64;Uruguay;Punta de Rieles-Barros Blancos;;Ruta 8;24.41;-34.761296;-56.014254
+UY65;Uruguay;Punta de Rieles-Barros Blancos;;Ruta 8;25.025;-34.757825;-56.009089
+UY66;Uruguay;Melo;;Ruta 8;391.991;-32.390461;-54.138702
+UY67;Uruguay;Melo;;Ruta 8;401.886;-32.347241;-54.168432
+UY68;Uruguay;Treinta y Tres;;Ruta 8;288.645;-33.202197;-54.383021
+UY69;Uruguay;Pirarajá;;Ruta 8;217.132;-33.743089;-54.753139
+UY70;Uruguay;Rocha;;Ruta 9;205.38;-34.502058;-54.333038
+UY71;Uruguay;Rocha;;Ruta 9;209.409;-34.477605;-54.302980
+UY72;Uruguay;Ecilda Paullier;;Ruta 11;14.621;-34.355310;-57.040452
+UY73;Uruguay;Juan Soler;;Ruta 11;39.646;-34.324825;-56.800992
+UY74;Uruguay;Juan Soler;;Ruta 11;38.923;-34.321209;-56.807564
+UY75;Uruguay;San Jacinto;;Ruta 11;139.39;-34.550585;-55.869341
+UY76;Uruguay;Santa Lucía;;Ruta 11;86.573;-34.461488;-56.377773
+UY77;Uruguay;Canelones;;Ruta 11;96.586;-34.521788;-56.298296
+UY78;Uruguay;Trinidad;;Ruta 14;138.644;-33.514665;-56.883038
+UY79;Uruguay;Rocha;;Ruta 15;27.482;-34.494775;-54.311573
+UY80;Uruguay;;;Ruta 21;323.1;-33.516386;-58.197658
+UY81;Uruguay;Puente s/Rio San Salvador;;Ruta 21;322.88;-33.517293;-58.199553
+UY82;Uruguay;Colonia;;Ruta 21;178.5;-34.436490;-57.839278
+UY83;Uruguay;Carmelo;;Ruta 21;255.71;-33.980725;-58.288208
+UY84;Uruguay;Melo;;Ruta 26;430.679;-32.365758;-54.211929
+UY85;Uruguay;Artigas (Acceso Ruta 4);;Ruta 30;128.28;-30.417575;-56.488151
+UY86;Uruguay;;;Ruta 34;41.09;-34.717026;-55.879323
+UY87;Uruguay;;;Ruta 34;42.19;-34.726445;-55.876800
+UY88;Uruguay;Las Piedras;;Ruta 67;24.85;-34.707079;-56.205078
+UY89;Uruguay;Sauce;;Ruta 67;39.395;-34.653224;-56.075296
+UY90;Uruguay;Barros Blancos;;Ruta 74;25.135;-34.754251;-56.019569
+UY91;Uruguay;Ruta 6;;Ruta 74;30.51;-34.715484;-56.051469
+UY92;Uruguay;Villa Jardines de Pando;;Ruta 75;35.175;-34.686702;-55.968101
+UY93;Uruguay;;;Ruta 81;10.39;-34.426197;-56.283258
+UY94;Uruguay;Paso a Pache;;Ruta 81;9.815;-34.428397;-56.288953
+UY95;Uruguay;;;Ruta 90;5.435;-32.323524;-58.045478
+UY96;Uruguay;;;Ruta 93;109.603;-34.864746;-55.139449
+UY97;Uruguay;;;Ruta 93;109.9;-34.864378;-55.136258
+UY98;Uruguay;Barrio Aeroparque;;Ruta 101;25.541;-34.789252;-56.001269
+UY99;Uruguay;Barrio Aeroparque;;Ruta 101;24.825;-34.795499;-56.003042
+UY100;Uruguay;Leopolis;;Ruta 102;22.9;-34.817893;-56.016562
+UY101;Uruguay;Parque Martinelli;;Ruta 102;24.22;-34.815366;-56.028771
+UY102;Uruguay;Los Paraisos;;Ruta 102;24.95;-34.812175;-56.035644
+UY103;Uruguay;Los Paraisos;;Ruta 102;25.085;-34.811585;-56.036915
+UY104;Uruguay;Campeón del Siglo;;Ruta 102;27.84;-34.797878;-56.062236
+UY105;Uruguay;Camino Cruz del Sur;;Ruta 102;31.618;-34.792213;-56.098328
+UY106;Uruguay;Camino Cruz del Sur;;Ruta 102;31.516;-34.792425;-56.097227
+UY107;Uruguay;Av de las Instrucciones;;Ruta 102;36.75;-34.797089;-56.153140
+UY108;Uruguay;Av de las Instrucciones;;Ruta 102;36.636;-34.796969;-56.151888
+UY109;Uruguay;Camino Fauquet;;Ruta 102;45.9;-34.782644;-56.245668
+UY110;Uruguay;Sauce;;Ruta 107;0.394;-34.644002;-56.070786
+UY111;Uruguay;Almenara;;Ruta Interbalnearia;22.079;-34.826162;-55.999516
+UY112;Uruguay;Almenara;;Ruta Interbalnearia;21.826;-34.827224;-56.001962
+UY113;Uruguay;Colinas de Solymar;;Ruta Interbalnearia;27.442;-34.801060;-55.950802
+UY114;Uruguay;Colinas de Solymar;;Ruta Interbalnearia;27.093;-34.803007;-55.953706
+UY115;Uruguay;Neptunia;;Ruta Interbalnearia;35.369;-34.780321;-55.872197
+UY116;Uruguay;Neptunia;;Ruta Interbalnearia;35.21;-34.780687;-55.873871
+UY117;Uruguay;Av. Nogueira y Colón;;Ruta Interbalnearia;37.065;-34.777390;-55.854055
+UY118;Uruguay;Av. Nogueira y Colón;;Ruta Interbalnearia;36.8;-34.777779;-55.856907
+UY119;Uruguay;Marindia;;Ruta Interbalnearia;40.435;-34.771024;-55.818147
+UY120;Uruguay;Marindia;;Ruta Interbalnearia;40.091;-34.771702;-55.821902
+UY121;Uruguay;San Luis;;Ruta Interbalnearia;64;-34.771762;-55.573401
+UY122;Uruguay;San Luis;;Ruta Interbalnearia;63;-34.765878;-55.582168

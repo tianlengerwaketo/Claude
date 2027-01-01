@@ -42,6 +42,18 @@ class RadarTest {
         assertNull(assertNotNull(engine.next(Fix(-34.005, -60.0, 180.0, 0.0))).seconds)
     }
 
+    @Test fun cityCameraIgnoresParallelStreet() {
+        val city = RadarData.parse("h\n1;CABA;CABA;;AV. X 100;;-34.600;-58.40")
+        fun at(lon: Double) = AlertEngine(city).next(Fix(-34.603, lon, 0.0, 11.0))
+        assertNotNull(at(-58.40))
+        assertNull(at(-58.4012)) // unos 110 m al costado
+    }
+
+    @Test fun cityDataLoads() {
+        val city = RadarData.parse(File("../app/src/main/assets/radares_caba.csv").readText())
+        assertTrue(city.size > 100 && city.all { it.urban }, "cámaras: ${city.size}")
+    }
+
     @Test fun officialDataLoads() {
         val all = RadarData.parse(File("../app/src/main/assets/radares_ar.csv").readText())
         assertTrue(all.size > 200, "puntos: ${all.size}")

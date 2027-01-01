@@ -6,13 +6,15 @@ data class Radar(
     val lat: Double,
     val lon: Double,
     val route: String,
-    val km: Double,
+    /** null en las cámaras urbanas, que no tienen kilómetro. */
+    val km: Double?,
     val place: String,
     val direction: String,
     /** Rumbo aproximado hacia km crecientes, si se puede estimar. */
     val ascendingBearing: Double? = null,
 ) {
     val id get() = "$lat,$lon,$direction"
+    val urban get() = km == null
 
     /** Rumbo del tránsito que fiscaliza; null si es ambos sentidos o no se sabe. */
     val trafficBearing: Double?
@@ -63,7 +65,7 @@ object RadarData {
                 lat = f[6].toDoubleOrNull() ?: return@mapNotNull null,
                 lon = f[7].toDoubleOrNull() ?: return@mapNotNull null,
                 route = f[4],
-                km = f[5].toDoubleOrNull() ?: return@mapNotNull null,
+                km = f[5].toDoubleOrNull(),
                 place = f[2].ifBlank { f[1] },
                 direction = f[3],
             )
@@ -74,12 +76,13 @@ object RadarData {
     // Usa el punto más cercano de la misma ruta con otro km, entre 0,5 y 20 km.
     // El km debe ser coherente con la distancia para descartar coordenadas erróneas.
     private fun ascendingBearing(r: Radar, all: List<Radar>): Double? {
+        val km = r.km ?: return null
         val other = all.asSequence()
-            .filter { it.route == r.route && it.km != r.km }
+            .filter { it.route == r.route && it.km != null && it.km != km }
             .map { it to Geo.distance(r.lat, r.lon, it.lat, it.lon) }
-            .filter { (o, d) -> d in 500.0..20_000.0 && abs(d - abs(o.km - r.km) * 1000) < 0.35 * d + 500 }
+            .filter { (o, d) -> d in 500.0..20_000.0 && abs(d - abs(o.km!! - km) * 1000) < 0.35 * d + 500 }
             .minByOrNull { it.second }?.first ?: return null
-        return if (other.km > r.km) Geo.bearing(r.lat, r.lon, other.lat, other.lon)
+        return if (other.km!! > km) Geo.bearing(r.lat, r.lon, other.lat, other.lon)
         else Geo.bearing(other.lat, other.lon, r.lat, r.lon)
     }
 }
@@ -100,8 +103,10 @@ class AlertEngine(private val radars: List<Radar>, private val rangeMeters: Doub
         return radars.asSequence()
             .map { it to Geo.distance(fix.lat, fix.lon, it.lat, it.lon) }
             .filter { (r, d) ->
-                d <= rangeMeters &&
-                    Geo.angleBetween(h, Geo.bearing(fix.lat, fix.lon, r.lat, r.lon)) <= 45 &&
+                val off = Geo.angleBetween(h, Geo.bearing(fix.lat, fix.lon, r.lat, r.lon))
+                d <= (if (r.urban) URBAN_RANGE else rangeMeters) && off <= 45 &&
+                    // En ciudad se descartan cámaras de calles paralelas.
+                    (!r.urban || d * sin(Math.toRadians(off)) <= URBAN_LATERAL) &&
                     (r.trafficBearing?.let { Geo.angleBetween(h, it) <= 110 } ?: true)
             }
             .minByOrNull { it.second }
@@ -130,6 +135,8 @@ class AlertEngine(private val radars: List<Radar>, private val rangeMeters: Doub
 
     companion object {
         const val MIN_SPEED = 3.0
+        private const val URBAN_RANGE = 600.0
+        private const val URBAN_LATERAL = 50.0
         private val THRESHOLDS = listOf(2000, 1000, 500, 200)
         fun roundMeters(m: Double): Int = if (m < 100) m.toInt() / 10 * 10 else (m / 50).roundToInt() * 50
     }

@@ -42,5 +42,7 @@ object RadarState {
         return if (s >= 60) "${s / 60} min ${s % 60} s" else "$s s"
     }
 
-    fun place(): String = upcoming?.radar?.let { "${it.route} km ${it.km} · ${it.place}" } ?: "—"
+    fun place(): String = upcoming?.radar?.let { r ->
+        if (r.urban) "${r.route} · ${r.place}" else "${r.route} km ${r.km} · ${r.place}"
+    } ?: "—"
 }

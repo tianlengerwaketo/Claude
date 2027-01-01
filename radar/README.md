@@ -12,8 +12,12 @@ App Android + Android Auto que avisa distancia y tiempo hasta el próximo radar 
 Se excluyeron 5 equipos con coordenadas claramente erróneas (Vicente López serie 155-158, Avia Terai 189).
 No se revisaron todos los demás puntos.
 
+`app/src/main/assets/radares_caba.csv`: cinemómetros de la Ciudad de Buenos Aires, de
+[BA Data](https://data.buenosaires.gob.ar/dataset/camaras-fijas-control-vehicular) (CC BY 2.5 AR), 2027-01-01.
+En ciudad se avisa a menos de 600 m y solo si la cámara está a menos de 50 m de la trayectoria.
+
 ## Limitaciones
-- No incluye radares móviles, provinciales ni urbanos. No trae velocidad máxima.
+- No incluye radares móviles, provinciales ni urbanos fuera de CABA. No trae velocidad máxima.
 - La distancia es en línea recta.
 - El sentido (ascendente/descendente) se estima; si no se puede, avisa igual.
 - En un auto real, Android Auto solo muestra la app si se instala desde Google Play

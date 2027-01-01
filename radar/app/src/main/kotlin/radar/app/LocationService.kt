@@ -44,7 +44,11 @@ class LocationService : Service(), LocationListener {
 
     override fun onCreate() {
         super.onCreate()
-        engine = AlertEngine(RadarData.parse(assets.open("radares_ar.csv").bufferedReader().use { it.readText() }))
+        engine = AlertEngine(
+            listOf("radares_ar.csv", "radares_caba.csv").flatMap { name ->
+                RadarData.parse(assets.open(name).bufferedReader().use { it.readText() })
+            },
+        )
         tts = TextToSpeech(this) { status ->
             if (status == TextToSpeech.SUCCESS) {
                 tts.language = Locale("es", "AR")

@@ -37,7 +37,7 @@ class MainActivity : Activity() {
             textSize = 12f
             gravity = Gravity.CENTER
             setPadding(0, 48, 0, 0)
-            text = "Solo radares fijos de rutas nacionales (fuente: ANSV). " +
+            text = "Radares fijos de rutas nacionales (ANSV) y de la Ciudad de Buenos Aires (BA Data). " +
                 "La lista puede estar incompleta o tener errores: respetá siempre la velocidad máxima."
         }
         setContentView(LinearLayout(this).apply {

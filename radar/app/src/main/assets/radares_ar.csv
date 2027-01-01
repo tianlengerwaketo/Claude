@@ -1,0 +1,331 @@
+serie;provincia;municipio;sentido;ruta;km;latitud;longitud
+652;Buenos Aires;San Nicolas de los Arroyos;Ascendente;RN 188;32.1;-33.58894402;-60.35276201
+661;Buenos Aires;San Nicolas de los Arroyos;Ascendente;RN 9;231.1;-33.3651003;-60.25365866
+662;Buenos Aires;San Nicolas de los Arroyos;Descendente;RN 9;231.1;-33.3651003;-60.25365866
+663;Buenos Aires;San Nicolas de los Arroyos;Descendente;RN 9;233.7;-33.34915619;-60.27483115
+664;Buenos Aires;San Nicolas de los Arroyos;Descendente;RN 9;233.7;-33.34915619;-60.27483115
+665;Buenos Aires;San Nicolas de los Arroyos;Descendente;RN 188;34.1;-33.60560604;-60.36189557
+667;Buenos Aires;San Nicolas de los Arroyos;Ascendente;RN 188;23.9;-33.5206558;-60.31508735
+668;Buenos Aires;San Nicolas de los Arroyos;Descendente;RN 188;24.8;-33.52817445;-60.31917759
+669;Buenos Aires;San Nicolas de los Arroyos;Descendente;RN 188;9.8;-33.40978042;-60.24192323
+670;Buenos Aires;San Nicolas de los Arroyos;Ascendente;RN 188;8.6;-33.40152183;-60.23405274
+671;Buenos Aires;San Nicolas de los Arroyos;Ascendente;RN 188;5.2;-33.37943145;-60.21051997
+672;Buenos Aires;San Nicolas de los Arroyos;Descendente;RN 188;5.2;-33.37943145;-60.21051997
+107;Buenos Aires;Exaltación de la Cruz;Ascendente;RN 8;78;-34.37343;-59.13378
+108;Buenos Aires;Exaltación de la Cruz;Ascendente;RN 8;78;-34.37343;-59.13378
+109;Buenos Aires;Exaltación de la Cruz;Descendente;RN 8;78;-34.37343;-59.13378
+110;Buenos Aires;Exaltación de la Cruz;Descendente;RN 8;78;-34.37343;-59.13378
+K4000-0103;Buenos Aires;Pellegrini;Ascendente;RN 5;496.08;-36.2779556;-63.1529404
+CO13;Buenos Aires;Vicente Lopez;Ascendente;Panamericana (Colectora este);16.4;-34.5143;-58.5203
+CO14;Buenos Aires;Vicente Lopez;Ascendente;Panamericana (Colectora este);16.4;-34.5143;-58.5203
+CO15;Buenos Aires;Vicente Lopez;Descendente;Panamericana (Colectora oeste);16.4;-34.5143;-58.5203
+CO16;Buenos Aires;Vicente Lopez;Descendente;Panamericana (Colectora oeste);16.4;-34.5143;-58.5203
+286;Buenos Aires;Tigre;Ascendente;RN 9;27;-34.48357041;-58.62651699
+287;Buenos Aires;Tigre;Ascendente;RN 9;27;-34.48357041;-58.62651699
+288;Buenos Aires;Tigre;Descendente;RN 9;27;-34.48357041;-58.62651699
+289;Buenos Aires;Tigre;Descendente;RN 9;27;-34.48357041;-58.62651699
+290;Buenos Aires;Tigre;Ascendente;RN 9;32;-34.47122102;-58.67729069
+291;Buenos Aires;Tigre;Ascendente;RN 9;32;-34.47122102;-58.67729069
+292;Buenos Aires;Tigre;Ascendente;RN 9;32;-34.47122102;-58.67729069
+293;Buenos Aires;Tigre;Ascendente;RN 9;32;-34.47122102;-58.67729069
+294;Buenos Aires;Tigre;Ascendente;RN 9;36;-34.44151219;-58.70453731
+295;Buenos Aires;Tigre;Ascendente;RN 9;36;-34.44151219;-58.70453731
+192;Buenos Aires;Adolfo Gonzalez Chávez;Ascendente;RN 3;451.6;-38.0316042;-60.12601519
+193;Buenos Aires;Adolfo Gonzalez Chávez;Descendente;RN 3;452.5;-38.03752898;-60.13342878
+214;Buenos Aires;Alberti;Ascendente;RN 5;188.2;-35.04978257;-60.25226819
+215;Buenos Aires;Alberti;Descendente;RN 5;189.8;-35.05546583;-60.26826222
+64;Buenos Aires;Baradero;Ascendente;RN 9;127.3;-33.93228766;-59.42035589
+115;Buenos Aires;Baradero;Descendente;RN 9;127.3;-33.93228766;-59.42035589
+125;Buenos Aires;Baradero;Ascendente;RN 9;127.3;-33.93228766;-59.42035589
+128;Buenos Aires;Baradero;Descendente;RN 9;127.3;-33.93228766;-59.42035589
+179;Buenos Aires;Bragado;Ascendente;RN 5;209.1;-35.13236244;-60.44731715
+180;Buenos Aires;Bragado;Descendente;RN 5;210.7;-35.14255815;-60.45891597
+95;Buenos Aires;Roque Perez;Ascendente;RN 205;151;-35.44199823;-59.52947651
+96;Buenos Aires;Roque Perez;Descendente;RN 205;151;-35.44199823;-59.52947651
+135;Buenos Aires;Roque Perez;Ascendente;RN 205;134.5;-35.37702619;-59.37077599
+137;Buenos Aires;Roque Perez;Ascendente;RN 205;138.4;-35.39691169;-59.40661233
+138;Buenos Aires;Roque Perez;Descendente;RN 205;138.8;-35.39938588;-59.41005582
+139;Buenos Aires;Roque Perez;Descendente;RN 205;134.5;-35.37702619;-59.37077599
+130;Buenos Aires;Villarino;Ascendente;RN 3;807.7;-39.51084206;-62.67170858
+131;Buenos Aires;Villarino;Descendente;RN 3;808.5;-39.51665;-62.67491
+132;Buenos Aires;Villarino;Ascendente;RN 22;732;-38.81521087;-62.69113284
+133;Buenos Aires;Villarino;Descendente;RN 22;733;-38.82080009;-62.69959454
+438;Buenos Aires;Villarino;Ascendente;RN 3;778;-39.25017464;-62.59400535
+449;Buenos Aires;Villarino;Descendente;RN 3;779.5;-39.263428;-62.59847928
+55;Buenos Aires;Carmen de Areco;Ascendente;RN 7;157.1;-34.46958641;-59.99865783
+61;Buenos Aires;Carmen de Areco;Descendente;RN 7;157.2;-34.4694986;-59.9997104
+63;Buenos Aires;Carmen de Areco;Ascendente;RN 7;147.7;-34.43577939;-59.91278934
+73;Buenos Aires;Carmen de Areco;Descendente;RN 7;148;-34.43713905;-59.91583111
+153;Buenos Aires;Chacabuco;Ascendente;RN 7;204.4;-34.60960988;-60.4436498
+154;Buenos Aires;Chacabuco;Descendente;RN 7;204.7;-34.60771081;-60.4461031
+257;Buenos Aires;Saladillo;Descendente;RN 205;181;-35.62001737;-59.77204861
+258;Buenos Aires;Saladillo;Ascendente;RN 205;181;-35.62001737;-59.77204861
+259;Buenos Aires;Saladillo;Descendente;RN 205;184;-35.63759988;-59.79580023
+260;Buenos Aires;Saladillo;Ascendente;RN 205;184;-35.63759988;-59.79580023
+208;Buenos Aires;Ituzaingó;Ascendente;RN 7;29;-34.62816389;-58.70895681
+209;Buenos Aires;Ituzaingó;Descendente;RN 7;29;-34.62816389;-58.70895681
+210;Buenos Aires;Ituzaingó;Descendente;RN 7;25;-34.6327332;-58.66600803
+211;Buenos Aires;Ituzaingó;Descendente;RN 7;25;-34.6327332;-58.66600803
+392;Buenos Aires;Ituzaingó;Ascendente;RN 7;29;-34.62816389;-58.70895681
+393;Buenos Aires;Ituzaingó;Descendente;RN 7;29;-34.62816389;-58.70895681
+394;Buenos Aires;Ituzaingó;Descendente;RN 7;25;-34.6327332;-58.66600803
+241;Buenos Aires;Moreno;Ascendente - Carril 1;RN 7;32.1;-34.63016557;-58.74248047
+242;Buenos Aires;Moreno;Ascendente - Carril 2;RN 7;32.1;-34.63016557;-58.74248047
+243;Buenos Aires;Moreno;Ascendente - Carril 3;RN 7;32.1;-34.63016557;-58.74248047
+244;Buenos Aires;Moreno;Descendente - Carril 1;RN 7;32.1;-34.63016557;-58.74248047
+245;Buenos Aires;Moreno;Descendente - Carril 2;RN 7;32.1;-34.63016557;-58.74248047
+246;Buenos Aires;Moreno;Descendente - Carril 3;RN 7;32.1;-34.63016557;-58.74248047
+247;Buenos Aires;Moreno;Ascendente - Carril 1;RN 7;43.2;-34.61378163;-58.85735344
+248;Buenos Aires;Moreno;Ascendente - Carril 2;RN 7;43.2;-34.61378163;-58.85735344
+249;Buenos Aires;Moreno;Ascendente - Carril 3;RN 7;43.2;-34.61378163;-58.85735344
+250;Buenos Aires;Moreno;Descendente - Carril 1;RN 7;43.2;-34.61378163;-58.85735344
+251;Buenos Aires;Moreno;Descendente - Carril 2;RN 7;43.2;-34.61378163;-58.85735344
+252;Buenos Aires;Moreno;Descendente - Carril 3;RN 7;43.2;-34.61378163;-58.85735344
+253;Buenos Aires;Marcos Paz;Ascendente;RN 3;47.6;-34.907028;-58.703024
+254;Buenos Aires;Marcos Paz;Ascendente;RN 3;47.6;-34.907028;-58.703024
+255;Buenos Aires;Marcos Paz;Descendente;RN 3;47.6;-34.907028;-58.703024
+256;Buenos Aires;Marcos Paz;Descendente;RN 3;47.6;-34.907028;-58.703024
+31;Buenos Aires;Campana;Ascendente;RN 12;89.7;-34.07680814;-58.99487679
+32;Buenos Aires;Campana;Ascendente;RN 12;89.7;-34.07680814;-58.99487679
+33;Buenos Aires;Campana;Descendente;RN 12;89.7;-34.07680814;-58.99487679
+34;Buenos Aires;Campana;Descendente;RN 12;89.7;-34.07680814;-58.99487679
+216;Buenos Aires;Campana;Ascendente;RN 9;75.4;-34.17963569;-58.9650638
+217;Buenos Aires;Campana;Ascendente;RN 9;75.4;-34.17963569;-58.9650638
+218;Buenos Aires;Campana;Ascendente;RN 9;75.4;-34.17963569;-58.9650638
+219;Buenos Aires;Campana;Descendente;RN 9;75.4;-34.17963569;-58.9650638
+220;Buenos Aires;Campana;Descendente;RN 9;75.4;-34.17963569;-58.9650638
+221;Buenos Aires;Campana;Descendente;RN 9;75.4;-34.17963569;-58.9650638
+222;Buenos Aires;Campana;Ascendente;RN 12;103;-33.95841525;-58.95771426
+223;Buenos Aires;Campana;Descendente;RN 12;103;-33.95841525;-58.95771426
+263;Buenos Aires;Bolivar;Descendente;RN 226;402;-36.23291894;-61.14105729
+264;Buenos Aires;Bolivar;Ascendente;RN 226;398;-36.25021989;-61.10377119
+405;Buenos Aires;Cañuelas;Ascendente/Descendente;RN 205;82;-35.09561206;-58.92643388
+406;Buenos Aires;Cañuelas;Ascendente/Descendente;RN 205;82;-35.09561206;-58.92643388
+407;Buenos Aires;Cañuelas;Ascendente/Descendente;RN 205;69.5;-35.05800359;-58.79627108
+408;Buenos Aires;Cañuelas;Ascendente/Descendente;RN 205;66.5;-35.04593973;-58.76820192
+409;Buenos Aires;Cañuelas;Ascendente/Descendente;RN 205;60;-35.00175031;-58.72046883
+410;Buenos Aires;Cañuelas;Ascendente/Descendente;RN 205;57;-34.98048866;-58.70037809
+147;Buenos Aires;Bahia Blanca;Ascendente;RN 35;8.9;-38.69032297;-62.33517751
+148;Buenos Aires;Bahia Blanca;Descendente;RN 35;8.9;-38.69032297;-62.33517751
+149;Buenos Aires;Bahia Blanca;Ascendente;RN 3;691.5;-38.732022;-62.3065857
+150;Buenos Aires;Bahia Blanca;Descendente;RN 3;692.3;-38.72788899;-62.31201134
+181;Buenos Aires;Lobos;Ascendente;RN 205;97;-35.17116358;-59.05649058
+182;Buenos Aires;Lobos;Descendente;RN 205;97;-35.17116358;-59.05649058
+C019;Buenos Aires;Lobos;Ascendente;RN 205;111;-35.24845476;-59.17216918
+C020;Buenos Aires;Lobos;Descendente;RN 205;111;-35.24845476;-59.17216918
+VR00020;Buenos Aires;Lobos;Ascendente;RN 205;85;-35.10477889;-58.95765097
+VR00021;Buenos Aires;Lobos;Descendente;RN 205;85;-35.10477889;-58.95765097
+199;Buenos Aires;Rojas;Ascendente;RN 188;130.1;-34.37838129;-60.76496311
+200;Buenos Aires;Rojas;Descendente;RN 188;130.1;-34.37838129;-60.76496311
+175;Buenos Aires;9 de julio;Ascendente;RN 5;291.4;-35.58258195;-61.13790454
+113;Buenos Aires;9 de julio;Descendente;RN 5;291.4;-35.58258195;-61.13790454
+114;Buenos Aires;9 de julio;Ascendente;RN 5;253;-35.40208044;-60.76655033
+116;Buenos Aires;9 de julio;Ascendente;RN 5;251;-35.39739688;-60.7478979
+153;Buenos Aires;Junin;Ascendente;RN 188;143.4;-34.47441231;-60.84272714
+154;Buenos Aires;Junin;Descendente;RN 188;159;-34.57013384;-60.96110435
+155;Buenos Aires;Junin;Ascendente;RN 188;159;-34.57013384;-60.96110435
+144;Buenos Aires;San Andrés de Giles;Descendente;RN 8;98;-34.30005;-59.32735
+145;Buenos Aires;San Andrés de Giles;Descendente;RN 8;98;-34.30005;-59.32735
+146;Buenos Aires;San Andrés de Giles;Ascendente;RN 8;98;-34.30005;-59.32735
+147;Buenos Aires;San Andrés de Giles;Ascendente;RN 8;98;-34.30005;-59.32735
+382;Buenos Aires;Exaltación de la Cruz;Ascendente;RN 8;67.5;-34.393985;-59.02637
+383;Buenos Aires;Exaltación de la Cruz;Descendente;RN 8;67.5;-34.393985;-59.02637
+378;Buenos Aires;Exaltación de la Cruz;Ascendente;RN 8;67.5;-34.393985;-59.02637
+379;Buenos Aires;Exaltación de la Cruz;Descendente;RN 8;67.5;-34.393985;-59.02637
+301;Buenos Aires;Pergamino;Ascendente;RN 8;206;-33.92779;-60.37736
+302;Buenos Aires;Pergamino;Descendente;RN 8;207;-33.92505;-60.38738
+303;Buenos Aires;Pergamino;Ascendente;RN 188;94.7;-34.08289613;-60.64028359
+304;Buenos Aires;Pergamino;Descendente;RN 188;94.7;-34.08289613;-60.64028359
+305;Buenos Aires;Pergamino;Ascendente;RN 188;66;-33.85947002;-60.51198371
+306;Buenos Aires;Pergamino;Descendente;RN 188;66;-33.85947002;-60.51198371
+523;Buenos Aires;Pergamino;Ascendente;RN 8;234;-33.93670519;-60.66382241
+524;Buenos Aires;Pergamino;Descendente;RN 8;234;-33.93670519;-60.66382241
+12;Chaco;Colonia Benitez;Ascendente;RN 11;1019.4;-27.3116034;-58.99567874
+13;Chaco;Campo Largo;Ascendente;RN 89;188.9;-26.79989335;-60.83208421
+14;Chaco;Colonia Benitez;Descendente;RN 11;1019.4;-27.3116034;-58.99567874
+17;Chaco;Puerto Tirol;Ascendente;RN 16;25.7;-27.36155224;-59.06104514
+18;Chaco;Lapachito;Ascendente;RN 16;66.7;-27.16247147;-59.38858501
+19;Chaco;La Tigra;Ascendente;RN 95;1074.5;-27.11511272;-60.58651535
+20;Chaco;Campo Largo;Descendente;RN 89;190;-26.80790528;-60.83875848
+26;Chaco;La Tigra;Ascendente;RN 95;1075.9;-27.10393402;-60.57968737
+29;Chaco;Resistencia;Descendente;RN 16;14.3;-27.41325174;-58.97152702
+32;Chaco;Puerto Tirol;Ascendente;RN 16;25.7;-27.36155224;-59.06104514
+34;Chaco;Machagai;Ascendente;RN 16;137.5;-26.93966485;-60.05749733
+38;Chaco;Machagai;Descendente;RN 16;137.5;-26.93966485;-60.05749733
+44;Chaco;Lapachito;Descendente;RN 16;66.7;-27.16247147;-59.38858501
+48;Chaco;Basail;Ascendente;RN 11;946;-27.88426262;-59.27830645
+49;Chaco;Basail;Descendente;RN 11;945;-27.89306664;-59.27559005
+51;Chaco;Basail;Ascendente;RN 11;945;-27.89306664;-59.27559005
+53;Chaco;Resistencia;Descendente;RN 16;14.3;-27.41325174;-58.97152702
+56;Chaco;Resistencia;Descendente;RN 16;10;-27.43067671;-58.93264589
+58;Chaco;La Tigra;Descendente;RN 95;1074.5;-27.11511272;-60.58651535
+62;Chaco;Colonia Benitez;Ascendente;RN 11;1019.1;-27.31417001;-58.996491
+65;Chaco;Corzuela;Descendente;RN 89;211;-26.963195;-60.95721842
+68;Chaco;Resistencia;Ascendente;RN 16;10;-27.43067671;-58.93264589
+77;Chaco;Resistencia;Ascendente;RN 16;16.7;-27.41132782;-58.9939004
+80;Chaco;Colonia Benitez;Descendente;RN 11;1019.1;-27.31417001;-58.996491
+84;Chaco;Resistencia;Ascendente;RN 16;16.7;-27.41132782;-58.9939004
+87;Chaco;Puerto Bastiani;Descendente;RN 16;34;-27.30068587;-59.1098645
+176;Chaco;Basail;Descendente;RN 11;946;-27.88426262;-59.27830645
+185;Chaco;Campo Largo;Descendente;RN 89;188.9;-26.79989335;-60.83208421
+196;Chaco;Quitilipi;Ascendente;RN 16;155;-26.882385;-60.220581
+197;Chaco;Quitilipi;Descendente;RN 16;155;-26.882385;-60.220581
+1;Corrientes;Riachuelo;Ascendente;RN 12;1018;-27.58417895;-58.74036218
+2;Corrientes;Riachuelo;Descendente;RN 12;1018.5;-27.57966525;-58.74062852
+3;Corrientes;Riachuelo;Ascendente;RN 12;1019.4;-27.57164189;-58.74194937
+4;Corrientes;Riachuelo;Descendente;RN 12;1019.9;-27.56725483;-58.74326753
+5;Corrientes;Riachuelo;Descendente;RN 12;1021;-27.55884106;-58.74911091
+74;Corrientes;Provincial Corrientes;Ascendente;RN 14;756.3;-27.96946167;-56.01008848
+75;Corrientes;Provincial Corrientes;Descendente;RN 14;756.8;-27.9657588;-56.00715291
+76;Corrientes;Provincial Corrientes;Descendente;RN 14;347.9;-30.58689003;-57.97664592
+77;Corrientes;Provincial Corrientes;Descendente;RN 14;347.9;-30.58689003;-57.97664592
+88;Corrientes;Provincial Corrientes;Ascendente;RN 117;5.9;-29.72160681;-57.15097157
+89;Corrientes;Provincial Corrientes;Ascendente;RN 117;5.9;-29.72160681;-57.15097157
+90;Corrientes;Provincial Corrientes;Descendente;RN 117;5.9;-29.72160681;-57.15097157
+91;Corrientes;Provincial Corrientes;Descendente;RN 117;5.9;-29.72160681;-57.15097157
+100;Corrientes;Santa Rosa;Ascendente;RN 118;61.2;-28.27701582;-58.14219176
+101;Corrientes;Santa Rosa;Ascendente;RN 118;62.6;-28.27186585;-58.12984595
+121;Corrientes;Provincial Corrientes;Ascendente;RN 14;349;-30.57696592;-57.9756976
+123;Corrientes;Provincial Corrientes;Ascendente;RN 14;349;-30.57696592;-57.9756976
+124;Corrientes;Parada Pucheta;Ascendente;RN 14;454.3;-29.89006771;-57.58181845
+125;Corrientes;Parada Pucheta;Ascendente;RN 14;454.3;-29.89006771;-57.58181845
+126;Corrientes;Bonpland;Ascendente;RN 14;470.2;-29.81526286;-57.44873252
+127;Corrientes;Bonpland;Ascendente;RN 14;470.2;-29.81526286;-57.44873252
+251;Corrientes;Provincial Corrientes;Ascendente/Descendente;RN 12;954;-28.13961288;-58.75845313
+252;Corrientes;Provincial Corrientes;Ascendente/Descendente;RN 12;1021.5;-27.55433407;-58.75007918
+269;Corrientes;Provincial Corrientes;Descendente;RN 12;941.5;-28.24121994;-58.70688575
+270;Corrientes;Provincial Corrientes;Ascendente;RN 12;976.7;-27.94559076;-58.79195748
+271;Corrientes;Provincial Corrientes;Ascendente;RN 12;1056.2;-27.39058281;-58.55675922
+900;Corrientes;Santa Rosa;Ascendente;RN 118;64.8;-28.25992864;-58.11163648
+3001;Corrientes;El Sombrero;Ascendente;RN 12;1004.13;-27.70620007;-58.76120285
+3002;Corrientes;El Sombrero;Descendente;RN 12;1004.58;-27.70215509;-58.76069471
+A01;Corrientes;Alvear;Ascendente;RN 14;601;-29.08649046;-56.55393768
+A02;Corrientes;Alvear;Descendente;RN 14;602.2;-29.0825368;-56.54524243
+EQ1;Corrientes;Esquina;Ascendente;RN 12;682.6;-30.03761718;-59.53009985
+EQ2;Corrientes;Esquina;Descendente;RN 12;688.5;-29.99498619;-59.51837244
+K4000 0257;Corrientes;San Cosme;Ascendente/Descendente;RN 12;1061.2;-27.3773359;-58.50903758
+K4000 0258;Corrientes;San Cosme;Ascendente/Descendente;RN 12;1071.3;-27.36823365;-58.41018697
+LC1;Corrientes;La Cruz;Ascendente;RN 14;583.3;-29.18007561;-56.67919731
+LC2;Corrientes;La Cruz;Descendente;RN 14;585.9;-29.16355682;-56.66355768
+RP1;Corrientes;Ramada Paso;Ascendente;RN 12;1082.1;-27.36607883;-58.30197915
+RP2;Corrientes;Ramada Paso;Descendente;RN 12;1082.2;-27.36616356;-58.30098115
+S01;Corrientes;Santo Tomé;Descendente;RN 14;684.8;-28.55387201;-56.07314966
+S02;Corrientes;Santo Tomé;Ascendente;RN 14;686.6;-28.54573416;-56.08545283
+V01;Corrientes;Villa Olivari;Ascendente;RN 12;1231.6;-27.62798237;-56.9138135
+V02;Corrientes;Villa Olivari;Descendente;RN 12;1232.9;-27.63252363;-56.9018068
+K4000-0061;Entre Ríos;;Ascendente;RN 14;117.5;-32.54225605;-58.34769152
+K4000-0063;Entre Ríos;;Ascendente;RN 14;261.1;-31.3461785;-58.09153498
+K4000-0064;Entre Ríos;;Ascendente;RN 14;328.1;-30.75697612;-58.01936163
+K4000-0210;Entre Ríos;;Descendente;RN 14;333;-30.71357981;-58.01013189
+K4000-0211;Entre Ríos;;Descendente;RN 14;261;-31.34705385;-58.09173121
+K4000-0212;Entre Ríos;;Descendente;RN 14;126.6;-32.471366;-58.30265737
+K4000-0213;Entre Ríos;;Descendente;RN 14;58.6;-33.01480813;-58.60798463
+K4000-0214;Entre Ríos;;Ascendente/Descendente;RN 18;18.1;-31.775834;-60.370875
+K4000-0215;Entre Ríos;;Ascendente/Descendente;RN 18;127;-31.84081;-59.25944
+K4000-0216;Entre Ríos;;Ascendente;RN 18;189.2;-31.72898;-58.637932
+K4000-0217;Entre Ríos;;Descendente;RN 18;189.2;-31.72898;-58.637932
+K4000-0218;Entre Ríos;;Ascendente;RN 18;220.4;-31.550744;-58.41315
+K4000-0219;Entre Ríos;;Descendente;RN 18;220.4;-31.550744;-58.41315
+K4000-0220;Entre Ríos;;Ascendente/Descendente;RN 174;57.2;-32.61774163;-60.18721543
+K4000-0221;Entre Ríos;;Ascendente/Descendente;RN 174;20;-32.80530654;-60.5121151
+K4000-0222;Entre Ríos;;Ascendente/Descendente;RN 174;9;-32.85633696;-60.61289011
+K4000-0249;Entre Ríos;;Ascendente;RN 14;0.12;-33.49889;-58.80091
+K4000-0250;Entre Ríos;;Ascendente;RN 14;151;-32.26071474;-58.2381604
+138;Mendoza;Las Heras;Ascendente;RN 40;3304.5;-32.83680764;-68.80492859
+139;Mendoza;Las Heras;Descendente;RN 40;3304.5;-32.83680764;-68.80492859
+140;Mendoza;Las Heras;Ascendente;RN 40;3303;-32.84949463;-68.80407747
+141;Mendoza;Las Heras;Descendente;RN 40;3303;-32.84949463;-68.80407747
+142;Mendoza;Las Heras;Ascendente;RN 40;3337;-32.59638767;-68.6717557
+143;Mendoza;Las Heras;Descendente;RN 40;3337;-32.59638767;-68.6717557
+M05;Mendoza;Santa Rosa;Ascendente;RN 7;954;-33.28997596;-68.04004236
+M06;Mendoza;Santa Rosa;Ascendente;RN 7;954;-33.28997596;-68.04004236
+M07;Mendoza;Santa Rosa;Descendente;RN 7;954;-33.28997596;-68.04004236
+M08;Mendoza;Santa Rosa;Descendente;RN 7;954;-33.28997596;-68.04004236
+M09;Mendoza;Santa Rosa;Ascendente;RN 7;966;-33.2354238;-68.14887939
+M1;Mendoza;Santa Rosa;Ascendente;RN 7;941;-33.33793586;-67.9137891
+M10;Mendoza;Santa Rosa;Ascendente;RN 7;966;-33.2354238;-68.14887939
+M11;Mendoza;Santa Rosa;Descendente;RN 7;966;-33.2354238;-68.14887939
+M12;Mendoza;Santa Rosa;Descendente;RN 7;966;-33.2354238;-68.14887939
+M2;Mendoza;Santa Rosa;Ascendente;RN 7;941;-33.33793586;-67.9137891
+M3;Mendoza;Santa Rosa;Descendente;RN 7;941;-33.33793586;-67.9137891
+M4;Mendoza;Santa Rosa;Descendente;RN 7;941;-33.33793586;-67.9137891
+106;Misiones;Puerto Iguazú;Descendente;RN 12;1635;-25.63864491;-54.53614119
+112;Misiones;Garupá;Ascendente;RN 12;1350;-27.45428828;-55.8617432
+113;Misiones;Garupá;Ascendente;RN 12;1350;-27.45428828;-55.8617432
+114;Misiones;Puerto Iguazú;Ascendente;RN 12;1635;-25.63864491;-54.53614119
+116;Misiones;Puerto Iguazú;Descendente;RN 12;1621;-25.74080754;-54.5353305
+117;Misiones;Puerto Iguazú;Ascendente;RN 12;1621;-25.74080754;-54.5353305
+856;Misiones;Puerto Iguazú;Ascendente;RN 12;1638;-25.6182176;-54.5556261
+857;Misiones;Puerto Iguazú;Descendente;RN 12;1638.1;-25.61753421;-54.55614938
+868;Misiones;Puerto Iguazú;Ascendente;RN 12;1638;-25.6182176;-54.5556261
+869;Misiones;Puerto Iguazú;Descendente;RN 12;1638.1;-25.61753421;-54.55614938
+K4000-0057;Misiones;;Descendente;Acceso Sur Posadas (RN 105);6;-27.50431363;-55.86171035
+K4000-0066;Misiones;;Ascendente/Descendente;RN 12;1411.3;-27.17325855;-55.44986848
+K4000-0067;Misiones;;Ascendente;Acceso Sur Posadas (RN 105);6;-27.50431363;-55.86171035
+K4000-0259;Misiones;Eldorado;Ascendente/Descendente;RN 12;1538.5;-26.44399212;-54.64420203
+K4000-0260;Misiones;Garuhape;Ascendente/Descendente;RN 12;1483;-26.81045341;-54.92742688
+K4000-0261;Misiones;Garupá;Ascendente/Descendente;RN 12;1553.4;-26.31772065;-54.61564516
+K4000-0262;Misiones;Hipolito Yrigoyen (Helvecia);Ascendente/Descendente;RN 12;1524.2;-26.53723659;-54.72331017
+K4000-0263;Misiones;Colonia Vctoria;Ascendente/Descendente;RN 12;1557.5;-26.28174194;-54.61334255
+K4000-0264;Misiones;Parque Nacional Iguazú;Ascendente/Descendente;RN 12;1635.7;-25.63432126;-54.54025161
+K4000-0265;Misiones;Parque Provincial Pto. Península;Ascendente/Descendente;RN 12;1621.6;-25.735084;-54.53372781
+K4000-0266;Misiones;Pto. Rico;Ascendente/Descendente;RN 12;1476.3;-26.82063819;-54.9918124
+K4000-0267;Misiones;Colonia Wanda;Ascendente/Descendente;RN 12;1591.5;-25.98249326;-54.58143985
+K4000-0268;Misiones;Leandro N Alem;Ascendente/Descendente;RN 14;847.6;-27.61720214;-55.32592937
+K4000-0269;Misiones;Oberá;Ascendente/Descendente;RN 14;871.6;-27.50759351;-55.12992842
+K4000-0270;Misiones;Salto Encantado;Ascendente/Descendente;RN 14;937.1;-27.08456455;-54.82474873
+K4000-0271;Misiones;Acceso a Parque Nacional Pto. Iguazú;Ascendente/Descendente;RN 101;0.17;-26.25325;-53.6446
+V01;Misiones;Colonia Victoria;Ascendente;RN 12;1552.6;-26.32487664;-54.6153992
+V02;Misiones;Colonia Victoria;Descendente;RN 12;1552.8;-26.32311485;-54.6153591
+V03;Misiones;El Alcazar;Ascendente;RN 12;1501.2;-26.69123716;-54.82324719
+V04;Misiones;El Alcazar;Descendente;RN 12;1502.1;-26.68939052;-54.81471629
+V05;Misiones;Campo Grande;Ascendente;RN 14;913.2;-27.22682365;-54.97482265
+V06;Misiones;Campo Grande;Descendente;RN 14;914.5;-27.2162191;-54.9691364
+168;Neuquen;Villa la Angostura;Descendente;RN 40;2109;-40.79643793;-71.59155254
+169;Neuquen;Villa la Angostura;Ascendente;RN 40;2112;-40.7748307;-71.61605386
+170;Neuquen;Villa la Angostura;Descendente;RN 40;2112;-40.7748307;-71.61605386
+171;Neuquen;Villa la Angostura;Descendente;RN 40;2119.5;-40.73064472;-71.67988493
+K4000-0238;Neuquen;Picun Leufu;Ascendente/Descendente;RN 237;1351.4;-39.51334057;-69.29282678
+K4000-0239;Neuquen;Picun Leufu;Ascendente;RN 237;1352.5;-39.52313335;-69.29668037
+K4000-0233;Salta;Metán;Ascendente/Descendente;9 (34);1459.20;-25.5081;-64.9803
+K4000-0234;Salta;Metán;Ascendente;9 (34);1461.30;-25.4892;-64.9786
+K4000-0235;Salta;Metán;Descendente;9 (34);1461.20;-25.4901;-64.9788
+36;Santa Fe;Fighiera;Ascendente;RN 9;260;-33.20423405;-60.49128664
+37;Santa Fe;Fighiera;Descendente;RN 9;260;-33.20423405;-60.49128664
+38;Santa Fe;Fighiera;Ascendente;RN 9;255;-33.2333928;-60.45120673
+39;Santa Fe;Fighiera;Descendente;RN 9;255;-33.2333928;-60.45120673
+96;Santa Fe;;Ascendente;RN 8;362.6;-33.78461;-61.950916
+101;Santa Fe;;Descendente;RN 9;398.3;-32.77925119;-61.78048081
+103;Santa Fe;;Ascendente;RN 9;361;-32.84654429;-61.39042719
+104;Santa Fe;;Descendente;RN 9;361;-32.84654429;-61.39042719
+105;Santa Fe;;Descendente;RN 11;793.3;-29.10610893;-59.64908201
+113;Santa Fe;;Ascendente;RN 34;216.9;-31.28868321;-61.53031536
+119;Santa Fe;;Descendente;RN 11;469.8;-31.6206;-60.7273
+120;Santa Fe;;Descendente;RN 11;469.8;-31.6206;-60.7273
+K4000-0240;Santa Fe;;Ascendente;RN 11;790.6;-29.12967691;-59.6540521
+K4000-0241;Santa Fe;;Descendente;RN 11;790.6;-29.12967691;-59.6540521
+87;Río Negro;;Ascendente;RN 22;859;-38.98504641;-64.12472301
+97;Río Negro;;Descendente;RN 250;269.9;-39.4138;-65.6911
+98;Río Negro;;Ascendente;RN 250;269.9;-39.4138;-65.6911
+99;Río Negro;;Ascendente;RN 151;4;-38.90698125;-68.0225602
+100;Río Negro;;Descendente;RN 151;4;-38.90698125;-68.0225602
+436;Río Negro;;Ascendente;RN 151;33;-38.69281872;-68.15953328
+437;Río Negro;;Descendente;RN 151;33;-38.69281872;-68.15953328
+606;Río Negro;Contralmirante Cordero;Ascendente;RN 151;22;-38.76167;-68.09896
+607;Río Negro;Contralmirante Cordero;Descendente;RN 151;23;-38.7508;-68.1071
+608;Río Negro;Contralmirante Cordero;Ascendente;RN 151;27;-38.72854127;-68.14173422
+609;Río Negro;Contralmirante Cordero;Descendente;RN 151;29;-38.72722129;-68.16091465
+618;Río Negro;Bariloche;Ascendente;RN 40;2030.2;-41.1751308;-71.347722
+619;Río Negro;El Bolson;Ascendente;RN 40;1913.05;-41.98204346;-71.52481256
+620;Río Negro;El Bolson;Descendente;RN 40;1917.07;-41.94987067;-71.53654637
+621;Río Negro;Dina Huapi;Ascendente;RN 40;2055;-41.06310335;-71.15728934
+622;Río Negro;Dina Huapi;Descendente;RN 40;2055;-41.06310335;-71.15728934
+623;Río Negro;Dina Huapi;Ascendente;RN 23;604.1;-41.07264;-71.15115
+624;Río Negro;Dina Huapi;Descendente;RN 23;604.1;-41.07264;-71.15115
+625;Río Negro;Bariloche;Descendente;RN 40;2030.2;-41.1751308;-71.347722
+NEO-0236;Río Negro;;Descendente;RN 22;1134.8;-39.08624662;-67.11554911
+NEO-0254;Río Negro;;Ascendente;RN 22;1127.7;-39.10082855;-67.04512922
+K4000-0285;Corrientes;Curuzú Cuatiá;Ascendente;RN 14;437.6;-29.9898;-57.7076
+K4000-0286;Corrientes;Curuzú Cuatiá;Descendente;RN 14;438.2;-29.9862;-57.7033
+K4000-0287;Corrientes;Curuzú Cuatiá;Ascendente/Descendente;RN 119;31.7;-29.8026;-58.0879
+K4000-0277;Neuquen;Piedra del Águila;Ascendente/Descendente;RN 237;1446.5;-40.0530;-70.0820

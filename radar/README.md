@@ -19,7 +19,8 @@ En ciudad se avisa a menos de 600 m y solo si la cámara está a menos de 50 m d
 `app/src/main/assets/radares_uy.csv`: radares de rutas nacionales de Uruguay, lista de
 [ubicaciones del MTOP](https://www.gub.uy/ministerio-transporte-obras-publicas/comunicacion/publicaciones/ubicacion-radares-0),
 2027-01-01. Las coordenadas se calcularon interpolando entre los mojones de la capa
-`rutas_SD` de geoservicios.mtop.gub.uy. Los equipos pueden operar de forma alternada.
+`rutas_SD` de geoservicios.mtop.gub.uy (siguiendo el trazado cuando faltan mojones). Quedan sin ubicar:
+Young (dos), Chuy, Río Branco, Melo, Campana y Ruta 93 km 2,5. Los equipos pueden operar de forma alternada.
 
 ## Limitaciones
 - No incluye radares móviles, provinciales ni urbanos fuera de CABA. No trae velocidad máxima.

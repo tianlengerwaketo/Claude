@@ -56,7 +56,8 @@ class RadarTest {
 
     @Test fun uruguayDataLoads() {
         val uy = RadarData.parse(File("../app/src/main/assets/radares_uy.csv").readText())
-        assertTrue(uy.size > 100, "puntos: ${uy.size}")
+        assertTrue(uy.size > 125, "puntos: ${uy.size}")
+        assertTrue(uy.any { it.route == "Ruta 1" && it.km == 174.21 }, "falta Colonia")
         assertTrue(uy.all { !it.urban && it.lat in -35.1..-30.0 && it.lon in -58.5..-53.0 })
     }
 
